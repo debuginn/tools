@@ -18,7 +18,3 @@ Generate square promo images with:
 
 Path:
 `debuginn-wx-xhs-poster/`
-
-## Build version
-
-Production builds publish `/build-version.json` with `YYYYMMDD` plus the short Git commit and the full source commit. Versions are generated during the build; no manual semantic version bump is required.
