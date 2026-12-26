@@ -25,8 +25,7 @@ jobs:
           hugo-version: "0.173.0"
 
       - name: Build
-        run: |
-          scripts/build-site.sh public --minify --panicOnWarning
+        run: hugo --minify --panicOnWarning
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
