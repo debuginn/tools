@@ -70,3 +70,7 @@ Both tools:
 ### Adding a Skill-only Card (no tool page)
 1. Create `content/tools/{skill}.md` and `content/zh/tools/{skill}.md`
 2. Set `installCode` and `buttons = ["install"]` — omit `toolType`/`toolCSS`/`toolJS`
+
+## Release versioning
+
+Use the automatic date + short commit build identifier. Preserve historical tags and framework/module version compatibility.
