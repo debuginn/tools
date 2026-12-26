@@ -26,8 +26,7 @@ jobs:
 
       - name: Build
         run: |
-          hugo --minify --panicOnWarning
-          scripts/write-build-version.sh public
+          scripts/build-site.sh public --minify --panicOnWarning
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
